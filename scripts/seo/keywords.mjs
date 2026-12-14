@@ -1,0 +1,18 @@
+export const keywordTargets = {
+  "/compress-image": ["image compressor", "photo compressor", "compress image", "jpg compress", "compress image to 100kb", "compress image to 200kb"],
+  "/resize-image": ["image resizer", "resize image", "resize image in pixels", "resize image for print"],
+  "/smart-fit": ["resize and compress image", "resize image to dimensions and file size"],
+  "/bulk-image-resizer": ["bulk image resizer", "resize multiple images"],
+  "/bulk-image-compressor": ["bulk image compressor", "compress multiple images"],
+  "/crop-image": ["image cropper", "crop image"],
+  "/rotate-image": ["rotate image"],
+  "/flip-image": ["flip image"],
+  "/remove-image-metadata": ["remove exif metadata"],
+  "/image-dimensions-checker": ["image dimensions checker"],
+  "/jpg-to-png": ["jpg to png"],
+  "/png-to-jpg": ["png to jpg"],
+  "/jpg-to-webp": ["jpg to webp"],
+  "/webp-to-jpg": ["webp to jpg"],
+  "/heic-to-jpg": ["heic to jpg", "convert heic to jpeg", "convert iphone photo to jpg"],
+  "/pdf-to-jpg": ["pdf to jpg", "convert pdf page to image", "pdf to jpg 300 dpi"],
+};
